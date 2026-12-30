@@ -23,6 +23,6 @@ jobs:
 
       - name: Build and Push
         run: |
-          IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}:v1
+          IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}:v2
           docker build -t $IMAGE .
           docker push $IMAGE
