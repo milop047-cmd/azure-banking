@@ -1,2 +1,4 @@
 flask
 reportlab
+azure-servicebus
+azure-identity
